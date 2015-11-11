@@ -1,8 +1,5 @@
 Scala - scalabla language, which grows with people's demands.
 
-+ runs on JVM
-+ is compatibile - no need to rewrite existing java programs, just add scala part :)
-
 ###Object Oriented programming 
 
 ... was so successful and is so popular, because all but some trivial programs need some structure. It was natura to enclose some structure and provide some functionality to it in some containers (objects)
@@ -27,6 +24,8 @@ Looking just as String, Java is a functional language. Because Strings are immut
 
 + scala is better than java - it has many immutable types: lists, tuples, maps, sets
 
+##Other Scala pros
+
 #### Scala is High level language 
 
 I am coding what it is rather than how to sonctruct it. To construct a Map, in Java it's 10 lines, in Scala just 1
@@ -38,3 +37,8 @@ I am coding what it is rather than how to sonctruct it. To construct a Map, in J
 Imperative style (mutable data, side effects) and/or Functional style (immutable data, no side effects). 
 
 + That's why I can use existing Java libraries, but also I can start programming in a functional way.
+
+#### is compatible
+
++ runs on JVM
++ no need to rewrite existing java programs, just add scala part :)
