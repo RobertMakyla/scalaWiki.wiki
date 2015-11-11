@@ -15,7 +15,7 @@ Unlike in Java, even `1+1` is using `Int.+()` method. Any value is an object and
 
 #### Functions as values - I can pass them as parameters, store in variables, define it anywhere
 
-+ concise - zwięzłość ( I am coding what it is rather than how to sonctruct it)
++ clearness
  
 #### Functions should have no side effects. Data should be immutable
 
@@ -27,6 +27,14 @@ Looking just as String, Java is a functional language. Because Strings are immut
 
 + scala is better than java - it has many immutable types: lists, tuples, maps, sets
 
-Scala gives choice between Imperative style (mutable data, side effects) and Functional style (immutable data, no side effects). 
+#### Scala is High level language 
+
+I am coding what it is rather than how to sonctruct it. To construct a Map, in Java it's 10 lines, in Scala just 1
+
++ concise - zwięzłość 
+
+#### Scala gives choice 
+
+Imperative style (mutable data, side effects) and/or Functional style (immutable data, no side effects). 
 
 + That's why I can use existing Java libraries, but also I can start programming in a functional way.
