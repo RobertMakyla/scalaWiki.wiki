@@ -1,6 +1,6 @@
 Scala - scalabla language, which grows with people's demands.
 
-###Object Oriented programming 
+### Object Oriented programming 
 
 ... was so successful and is so popular, because all but some trivial programs need some structure. It was natura to enclose some structure and provide some functionality to it in some containers (objects)
 
@@ -8,7 +8,7 @@ Scala is **Object Oriented in a pure form**
 
 Unlike in Java, even `1+1` is using `Int.+()` method. Any value is an object and opration is a method/function call.
 
-###Functional Language
+### Functional Language
 
 #### Functions as values - I can pass them as parameters, store in variables, define it anywhere
 
@@ -32,6 +32,13 @@ I am coding what it is rather than how to sonctruct it. To construct a Map, in J
 
 + concise - zwięzłość 
 
+#### Scala is statically typed
+
+Statically typed languages - safe but too verboose, too much (unnecessary) declaring
+Dynamically types languages - no declating but unsafe, programmers don't know what the type is
+
++ Scala is statically typed - so type is always verifiable, but no need for declarations cause it's computed by compilator :)
+
 #### Scala gives choice 
 
 Imperative style (mutable data, side effects) and/or Functional style (immutable data, no side effects). 
@@ -42,10 +49,3 @@ Imperative style (mutable data, side effects) and/or Functional style (immutable
 
 + runs on JVM
 + no need to rewrite existing java programs, just add scala part :)
-
-#### Scala is statically typed
-
-Statically typed languages - safe but too verboose, too much (unnecessary) declaring
-Dynamically types languages - no declating but unsafe, programmers don't know what the type is
-
-+ Scala is statically typed - so type is always verifiable, but no need for declarations cause it's computed by compilator :)
