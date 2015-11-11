@@ -14,7 +14,7 @@ Unlike in Java, even `1+1` is using `Int.+()` method. Any value is an object and
 
 + clearness
  
-#### Functions should have no side effects. Data should be immutable
+#### Functions have no side effects
 
 + reduces concurrency problem
 
