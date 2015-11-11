@@ -28,7 +28,7 @@ Looking just as String, Java is a functional language. Because Strings are immut
 
 #### Scala is High level language 
 
-I am coding what it is rather than how to sonctruct it. To construct a Map, in Java it's 10 lines, in Scala just 1
+I am coding what it is rather than how to construct it. To filter some Map, in Java it's 10 lines, in Scala just 1
 
 + concise - zwięzłość 
 
