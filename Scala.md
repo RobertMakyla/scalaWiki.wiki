@@ -2,7 +2,7 @@ Scala - scalabla language, which grows with people's demands.
 
 + runs on JVM, works with java code
 
-##Object Oriented programming 
+###Object Oriented programming 
 
 ... was so successful and is so popular, because all but some trivial programs need some structure. It was natura to enclose some structure and provide some functionality to it in some containers (objects)
 
@@ -10,7 +10,7 @@ Scala is **Object Oriented in a pure form**
 
 Unlike in Java, even `1+1` is using `Int.+()` method. Any value is an object and opration is a method/function call.
 
-##Functional Language**
+###Functional Language
 
 The idea of functional language is older than computers. Ther are 2 rules:
 
