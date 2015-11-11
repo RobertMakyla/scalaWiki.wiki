@@ -45,7 +45,12 @@ Imperative style (mutable data, side effects) and/or Functional style (immutable
 
 #### Scala is statically typed
 
-Type is calculated from what the content contains - even very complex
+cons:
 
-+ runs on JVM
-+ no need to rewrite existing java programs, just add scala part :)
+- programs are too verbose,
+- prevent programmers from expressing themselves as they wish
+
+pros:
+
++ less verbose
++ flexible
