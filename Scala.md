@@ -38,7 +38,14 @@ Imperative style (mutable data, side effects) and/or Functional style (immutable
 
 + That's why I can use existing Java libraries, but also I can start programming in a functional way.
 
-#### is compatible
+#### Scala is compatible
+
++ runs on JVM
++ no need to rewrite existing java programs, just add scala part :)
+
+#### Scala is statically typed
+
+Type is calculated from what the content contains - even very complex
 
 + runs on JVM
 + no need to rewrite existing java programs, just add scala part :)
