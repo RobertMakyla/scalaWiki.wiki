@@ -14,7 +14,7 @@ Unlike in Java, even `1+1` is using `Int.+()` method. Any value is an object and
 
 The idea of functional language is older than computers. Ther are 2 rules:
 
-1. You can treat functions as values, pass them as parameters, store in variables, define function in another function.
+####You can treat functions as values, pass them as parameters, store in variables, define function in another function.
 
 - expressiveness - wyrazistość
 - legible - czytelność
@@ -26,7 +26,7 @@ Looking just as String, Java is a functional language. Because Strings are immut
 
 Scala is better - it has many immutable types: lists, tuples, maps, sets
  
-2. Functions should have no side effects.
+####Functions should have no side effects.
 
 - reduces concurrency problem
 
