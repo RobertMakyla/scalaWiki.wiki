@@ -48,4 +48,4 @@ Imperative style (mutable data, side effects) and/or Functional style (immutable
 Statically typed languages - safe but too verboose, too much (unnecessary) declaring
 Dynamically types languages - no declating but unsafe, programmers don't know what the type is
 
-+ Scala is statically typed - so type is always verifiable, but no need for declarations cause it's computed :)
++ Scala is statically typed - so type is always verifiable, but no need for declarations cause it's computed by compilator :)
