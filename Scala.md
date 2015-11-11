@@ -12,7 +12,7 @@ Unlike in Java, even `1+1` is using `Int.+()` method. Any value is an object and
 
 #### Functions as values - I can pass them as parameters, store in variables, define it anywhere
 
-+ clearness
++ clearness, more flexibility
  
 #### Functions have no side effects
 
