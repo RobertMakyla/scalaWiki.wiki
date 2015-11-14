@@ -17,10 +17,9 @@ I can pass them as parameters, store in variables, define it anywhere
 + clearness, more flexibility
  
 #### Functions have no side effects
+#### Data should be immutable
 
 + reduces concurrency problem
-
-#### Data should be immutable
 
 Looking just as String, Java is a functional language. Because Strings are immutable in Java (s.replaceAll(";", "") yields new string object, not modifying the old one)
 
