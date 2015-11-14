@@ -10,7 +10,9 @@ Unlike in Java, even `1+1` is using `Int.+()` method. Any value is an object and
 
 ### Functional Language
 
-#### Functions as values - I can pass them as parameters, store in variables, define it anywhere
+#### Functions as values
+
+I can pass them as parameters, store in variables, define it anywhere
 
 + clearness, more flexibility
  
