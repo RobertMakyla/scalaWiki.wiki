@@ -16,8 +16,7 @@ I can pass them as parameters, store in variables, define it anywhere
 
 + clearness, more flexibility
  
-#### Functions have no side effects
-#### Data should be immutable
+#### Functions have no side effects. Data should be immutable
 
 + reduces concurrency problem
 
