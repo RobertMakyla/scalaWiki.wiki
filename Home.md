@@ -10,6 +10,10 @@ Unlike in Java, even `1+1` is using `Int.+()` method. Any value is an object and
 
 ### Functional Language
 
+map/fold/forEach instead of loops which are error-prone
+
+*Option* rather than null (To avoid NPE, java started using @Nullable and if not then we assume null is impossible)
+
 #### Functions as values
 
 I can pass them as parameters, store in variables, define it anywhere
