@@ -1,9 +1,9 @@
 ### DONE
 
-call by-value, by-name, 
-Try{} 
-implicit Conversions and Parameters - Type Classes KATA
-ExecutionContext,  Async/Sync, Future, 
+- call by-value, by-name
+- Try{} 
+- implicit Conversions and Parameters - Type Classes KATA
+- ExecutionContext,  Async/Sync, Future
 
 ### Still TODO
 
