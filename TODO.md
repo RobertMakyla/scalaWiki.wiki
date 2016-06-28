@@ -36,9 +36,9 @@ scala design patterns (FlatSpec Fixture) !!!
 - Kata: - coursera excercises (scala, *reactive programming)
 			- new JBooker Web (Guice, Akka, Sbt, Spray: REST for Akka, Tests) 
 				(holding & renewing Sessions to external service (SwapsWire) by Actors)
+           - https://www.hackerrank.com
            - scala by Example (Odersky)
            - 99 scala problems !!! (21 done)
-           - Scala Tutorial Through Katas , rosetta codes-general ? (bowling game etc..)
 
 
 - Slick - persistance for Scala
