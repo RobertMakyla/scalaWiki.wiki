@@ -5,7 +5,7 @@
 - implicit Conversions and Parameters - Type Classes KATA
 - ExecutionContext,  Async/Sync, Future
 
-- for-comprehension - on Lists (flatMap/Map, synthatic sugar - zamienia Monadowe flatmapy na krótsze pisanie)
+- for-comprehension - on Lists (flatMap/Map, synthatic sugar - changing flatmaps/maps to sugared syntax)
 
 ### Still TODO
 
