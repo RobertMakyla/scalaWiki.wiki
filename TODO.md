@@ -5,13 +5,13 @@
 - implicit Conversions and Parameters - Type Classes KATA
 - ExecutionContext,  Async/Sync, Future
 
+- for-comprehension - on Lists (flatMap/Map, synthatic sugar - zamienia Monadowe flatmapy na krótsze pisanie)
+
 ### Still TODO
 
 Promise, Await...onComplete (callback method)
 
 for-comprehension (for doing through Monads of the same type (options/Eithers/Futures.. etc)), 
-		 \__ synthatic sugar (zamienia Monadowe flatmapy na krótsze pisanie)
-		  \__ pobawić sie - yield zwraca zapakowaną wartość czy odpakowaną ?
 
 manifesty, 
 
