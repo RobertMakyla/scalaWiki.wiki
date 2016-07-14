@@ -25,6 +25,8 @@ scala design patterns (FlatSpec Fixture) !!!
 - CleanCode (Best Practice for All Programmers)
 
 - ScalaZ/CATs ( \/- http://eed3si9n.com/learning-scalaz/ ) 3 weeks
+  CATS: https://www.scala-exercises.org/ 
+
 - Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
 
 - Akka start ( http://doc.akka.io/docs/akka/2.0.2/ )
