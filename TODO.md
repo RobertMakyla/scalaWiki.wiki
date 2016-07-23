@@ -6,12 +6,11 @@
 - ExecutionContext,  Async/Sync, Future
 
 - for-comprehension - on Lists (flatMap/Map, synthatic sugar - changing flatmaps/maps to sugared syntax)
+- for-comprehension (for doing through Monads of the same type (options/Eithers/Futures.. etc)), 
 
 ### Still TODO
 
 Promise, Await...onComplete (callback method)
-
-for-comprehension (for doing through Monads of the same type (options/Eithers/Futures.. etc)), 
 
 manifesty, 
 
