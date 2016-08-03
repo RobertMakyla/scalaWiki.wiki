@@ -1,7 +1,7 @@
 ### DONE
 
 - call by-value, by-name
-- Try{} 
+- Try() instead of try{}catch{}
 - implicit Conversions and Parameters - Type Classes KATA
 - ExecutionContext,  Async/Sync, Future
 
@@ -10,16 +10,14 @@
 
 ### Still TODO
 
-Promise, Await...onComplete (callback method)
+ - Promise vs Future, Await...onComplete (callback method)
 
-manifesty, 
+ - manifesty, 
 
-scala design patterns (FlatSpec Fixture) !!! 
+ - scala design patterns (FlatSpec Fixture) !!! 
 
-(error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/)
-
--. Functional Programming in Scala (Monoids, monads)
-		monoidy, Semigroup, monady, funkcje monadyczne(map vs. flatmap), type-classes,  
+ - Functional Programming in Scala (Monoids, monads) - THE RED BOOK
+   (monoidy, Semigroup, monady, funkcje monadyczne(map vs. flatmap), type-classes )
 
 - CleanCode (Best Practice for All Programmers)
 
@@ -32,14 +30,15 @@ scala design patterns (FlatSpec Fixture) !!!
 - Akka in Action 
 - Akka Visualisation !!! :) najs
 
-- Play, Spark, Spray - frameworks
+ - error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/
 
-- Kata: - coursera excercises (scala, *reactive programming)
-			- new JBooker Web (Guice, Akka, Sbt, Spray: REST for Akka, Tests) 
+- Play, SPARK, KAFKA, Hadoop, Spray - frameworks
+
+- Kata: new JBooker Web (Guice, Akka, Sbt, Spray: REST for Akka, Tests) 
 				(holding & renewing Sessions to external service (SwapsWire) by Actors)
-           - https://www.hackerrank.com
-           - scala by Example (Odersky)
-           - 99 scala problems !!! (21 done)
+- Kata: https://www.hackerrank.com
+- Kata: scala by Example (Odersky)
+- Kata: 99 scala problems !!! (21 done)
 
 
 - Slick - persistance for Scala
@@ -50,4 +49,13 @@ scala design patterns (FlatSpec Fixture) !!!
 - Pattern: "Thin Cake" Pattern (DI by Warski)  http://www.warski.org/blog/2014/02/using-scala-traits-as-modules-or-the-thin-cake-pattern/
 
 - Scala in Depth (7 type classes, 9 Actors, 11 Patterns, Monads)
-- Lift in Action (Comet pattern / PAC model)
+*- Lift in Action (Comet pattern / PAC model)
+
+### To Refresh
+
+ - web sockets
+ - web services
+ - queues (dynamic queues, message brokers)
+ - gc - memory mgmt
+ - restful principles,  (best way of transfering)
+ - DevOps book (general healthy pipeline principles)
