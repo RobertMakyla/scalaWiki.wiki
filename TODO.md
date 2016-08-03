@@ -56,7 +56,7 @@
  - web sockets
  - web services
  - queues (dynamic queues, message brokers)
- - gc - memory mgmt
+ - memory mgmt (-Xms and -Xmx, http://www.linuxatemyram.com/, Full GC: CPU consuming)
  - restful principles,  (best way of transfering)
  - DevOps book (general healthy pipeline principles)
  - kolekcje w scali
