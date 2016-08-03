@@ -59,3 +59,5 @@
  - gc - memory mgmt
  - restful principles,  (best way of transfering)
  - DevOps book (general healthy pipeline principles)
+ - kolekcje w scali
+ - algorytmy (np sortowania?)
