@@ -8,48 +8,49 @@
 - for-comprehension - on Lists (flatMap/Map, synthatic sugar - changing flatmaps/maps to sugared syntax)
 - for-comprehension (for doing through Monads of the same type (options/Eithers/Futures.. etc)), 
 
-### Still TODO
+### ------------ Scala Language , Revising -----------------
 
- - Promise vs Future, Await...onComplete (callback method)
-
- - manifesty, 
-
+ - quick reviewing **Programming in Scala** (0/35 chaters)
+ - Revising **Scala for the impatient** + playground (0/25 chapters)
  - scala design patterns (FlatSpec Fixture) !!! 
 
- - Functional Programming in Scala (Monoids, monads) - THE RED BOOK
-   (monoidy, Semigroup, monady, funkcje monadyczne(map vs. flatmap), type-classes )
+ - manifesty
 
-- CleanCode (Best Practice for All Programmers)
+### --------------- FP --------------------------
+ - Promise vs Future, Await...onComplete (callback method)
 
-- ScalaZ/CATs ( \/- http://eed3si9n.com/learning-scalaz/ ) 3 weeks
-  CATS: https://www.scala-exercises.org/ 
+ - **Functional Programming in Scala** + excercises (0/15 chapters)
 
-- Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
+ - **ScalaZ** ( \/- http://eed3si9n.com/learning-scalaz/ ) 3 weeks
 
-- Akka start ( http://doc.akka.io/docs/akka/2.0.2/ )
-- Akka in Action 
-- Akka Visualisation !!! :) najs
+ - Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
 
- - error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/
+ - Pattern: "Thin Cake" Pattern (DI by Warski)  http://www.warski.org/blog/2014/02/using-scala-traits-as-modules-or-the-thin-cake-pattern/
 
-- Play, SPARK, KAFKA, Hadoop, Spray - frameworks
+### --------- frameworks ----------------------
 
-- Kata: new JBooker Web (Guice, Akka, Sbt, Spray: REST for Akka, Tests) 
-				(holding & renewing Sessions to external service (SwapsWire) by Actors)
-- Kata: https://www.hackerrank.com
-- Kata: scala by Example (Odersky)
-- Kata: 99 scala problems !!! (21 done)
+ - **Akka Actors** start ( http://doc.akka.io/)
+ - **Akka Actors** Visualisation !
+ - **Akka Actors** error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/
 
+- Spark, Play, Hadoop, Scala.JS, ..., KAFKA
 
 - Slick - persistance for Scala
 - SBT in Action  (160 pages) or Pawel Panasewicz's way: http://www.scala-sbt.org/0.13/tutorial/index.html
 
-- macros in Scala?
 
-- Pattern: "Thin Cake" Pattern (DI by Warski)  http://www.warski.org/blog/2014/02/using-scala-traits-as-modules-or-the-thin-cake-pattern/
+### ------- KATA ----------------------------
 
-- Scala in Depth (7 type classes, 9 Actors, 11 Patterns, Monads)
-*- Lift in Action (Comet pattern / PAC model)
+- Kata: https://www.hackerrank.com
+- Kata: THE RED BOOK - exercises in playground
+- Kata: 99 scala problems !!! (21 done)
+
+
+### ------------- in case of sleepless nights -------------
+
+- CleanCode (Best Practice for All Programmers)
+- CATS: https://www.scala-exercises.org/ 
+
 
 ### To Refresh
 
