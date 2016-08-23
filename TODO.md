@@ -1,17 +1,7 @@
-### DONE
-
-- call by-value, by-name
-- Try() instead of try{}catch{}
-- implicit Conversions and Parameters - Type Classes KATA
-- ExecutionContext,  Async/Sync, Future
-
-- for-comprehension - on Lists (flatMap/Map, synthatic sugar - changing flatmaps/maps to sugared syntax)
-- for-comprehension (for doing through Monads of the same type (options/Eithers/Futures.. etc)), 
-
 ### ------------ Scala Language , Revising -----------------
 
- - quick reviewing **Programming in Scala** (0/35 chaters)
- - Revising **Scala for the impatient** + playground (0/25 chapters)
+ - quick reviewing *Programming in Scala* (**8/35** chapters done)
+ - Revising *Scala for the impatient* + playground (0/25 chapters)
  - scala design patterns (FlatSpec Fixture) !!! 
 
  - manifesty
@@ -19,9 +9,9 @@
 ### --------------- FP --------------------------
  - Promise vs Future, Await...onComplete (callback method)
 
- - **Functional Programming in Scala** + excercises (0/15 chapters)
+ - *Functional Programming in Scala* + excercises (0/15 chapters)
 
- - **ScalaZ** ( \/- http://eed3si9n.com/learning-scalaz/ ) 3 weeks
+ - *ScalaZ* ( \/- http://eed3si9n.com/learning-scalaz/ ) 3 weeks
 
  - Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
 
@@ -29,14 +19,14 @@
 
 ### --------- frameworks ----------------------
 
- - **Akka Actors** start ( http://doc.akka.io/)
- - **Akka Actors** Visualisation !
- - **Akka Actors** error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/
+ - *Akka Actors* start ( http://doc.akka.io/)
+ - *Akka Actors* Visualisation !
+ - *Akka Actors* error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/
 
 - Spark, Play, Hadoop, Scala.JS, ..., KAFKA
 
 - Slick - persistance for Scala
-- SBT in Action  (160 pages) or Pawel Panasewicz's way: http://www.scala-sbt.org/0.13/tutorial/index.html
+- SBT  - some fast tutorial (http://www.scala-sbt.org/0.13/tutorial/index.html)
 
 
 ### ------- KATA ----------------------------
