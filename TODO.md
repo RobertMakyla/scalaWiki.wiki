@@ -55,6 +55,7 @@
 
  - web sockets
  - web services
+ - tcp/udp
  - queues (dynamic queues, message brokers)
  - memory mgmt (-Xms and -Xmx, http://www.linuxatemyram.com/, Full GC: CPU consuming, heap/stack)
  - restful principles,  (best way of transfering)
