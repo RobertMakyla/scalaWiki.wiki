@@ -1,6 +1,6 @@
 ### ------------ Scala Language , Revising -----------------
 
- - quick reviewing *Programming in Scala* (**12/35** chapters done)
+ - quick reviewing *Programming in Scala* (**16/35** chapters done)
  - Revising *Scala for the impatient* + playground (0/25 chapters)
  - scala design patterns (FlatSpec Fixture) !!! 
 
