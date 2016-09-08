@@ -23,7 +23,7 @@
  - *Akka Actors* Visualisation !
  - *Akka Actors* error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/
 
- - Scala.JS ( Scala-to-js compilator, eg: on Akka HTTP + ActorSystem as server), ..., KAFKA
+ - Scala.JS ( Scala-to-js transformer, could cooperate with React JSlib like in fb, eg: on Akka HTTP + ActorSystem as server), ..., KAFKA
  - Play (whole server on netty)
  - Spark, Hadoop
  
