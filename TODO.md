@@ -46,6 +46,7 @@
 
  - web sockets
  - web services
+ - JVM / GC
  - tcp/udp , protocols (sh/scp/ftp/telnet) MAC(WAN vs LAN), WIFI (crypting algorithms ,AES/Txxx, channels etc)
  - queues (dynamic queues, message brokers)
  - memory mgmt (-Xms and -Xmx, http://www.linuxatemyram.com/, Full GC: CPU consuming, heap/stack)
