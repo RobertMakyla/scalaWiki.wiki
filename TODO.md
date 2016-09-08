@@ -23,8 +23,10 @@
  - *Akka Actors* Visualisation !
  - *Akka Actors* error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/
 
-- Spark, Play, Hadoop, Scala.JS, ..., KAFKA
-
+ - Scala.JS ( Scala-to-js compilator, eg: on Akka HTTP + ActorSystem as server), ..., KAFKA
+ - Play (whole server on netty)
+ - Spark, Hadoop
+ 
 - Slick - persistance for Scala
 - SBT  - some fast tutorial (http://www.scala-sbt.org/0.13/tutorial/index.html)
 
