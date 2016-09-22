@@ -2,8 +2,6 @@
 
  - quick reviewing *Programming in Scala* (**17/35** chapters done)
  - Revising *Scala for the impatient* + playground (0/25 chapters)
- - scala design patterns (FlatSpec Fixture) !!! 
-
  - manifesty
 
 ### --------------- FP --------------------------
@@ -11,11 +9,13 @@
 
  - *Functional Programming in Scala* + excercises (0/15 chapters)
 
+ - *Scala Design Patterns* - from Safari
+    --- Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
+    --- Pattern: "Thin Cake" Pattern (DI by Warski)  http://www.warski.org/blog/2014/02/using-scala-traits-as-modules-or-the-thin-cake-pattern/
+    --- scala design patterns (FlatSpec Fixture) !!! 
+
  - *ScalaZ* ( \/- http://eed3si9n.com/learning-scalaz/ ) 3 weeks
 
- - Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
-
- - Pattern: "Thin Cake" Pattern (DI by Warski)  http://www.warski.org/blog/2014/02/using-scala-traits-as-modules-or-the-thin-cake-pattern/
 
 ### --------- frameworks ----------------------
 
