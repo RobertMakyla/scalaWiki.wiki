@@ -24,9 +24,14 @@
  - *Akka Actors* error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/
  - Akka Streams !!!
 
- - Scala.JS ( Scala-to-js transformer, could cooperate with React JSlib like in fb, eg: on Akka HTTP + ActorSystem as server), ..., KAFKA
+ - Scala.JS ( Scala-to-js compilator, could cooperate with ReactJS lib like in fb, eg: on Akka HTTP + ActorSystem as server), ..., 
+ - ReactJS -nie ma zarządzania stanem, tylko do renderowania widoku z danych (nie ma modelu ani controlera)
+ - DIODE (https://github.com/ochrons/diode) unidirectional data flow in Frontend
+ - Json Web tokens - alternatywa dla Session/Cookies (po restarcie, user ciagle może działać bo ma tokeny w ktorych jest info do autentykacji)
+ - *AngularJS jest mniej funkcyjny od ReackJS bo ma 2way data binding (duzo mutowalnego stanu)
  - Play (whole server on netty)
  - Spark, Hadoop
+ - KAFKA
  
 - Slick - persistance for Scala
 - SBT  - some fast tutorial (http://www.scala-sbt.org/0.13/tutorial/index.html)
