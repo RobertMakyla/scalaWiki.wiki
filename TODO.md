@@ -1,8 +1,7 @@
 ### ------------ Scala Language , Revising -----------------
 
- - quick reviewing *Programming in Scala* (**17/35** chapters done)
- - Revising *Scala for the impatient* + playground (0/25 chapters)
- - manifesty
+ - quick reviewing *Programming in Scala* (**20/35** chapters done)
+ - Revising *Scala for the impatient* + playground (0/25 chapters)  -  manifesty
 
 ### --------------- FP --------------------------
  - Promise vs Future, Await...onComplete (callback method)
