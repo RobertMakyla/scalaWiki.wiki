@@ -1,6 +1,6 @@
 ### ------------ Scala Language , Revising -----------------
 
- - quick reviewing *Programming in Scala* (**20/35** chapters done)
+ - quick reviewing *Programming in Scala* (**23/35** chapters done)
  - Revising *Scala for the impatient* + playground (0/25 chapters)  -  manifesty
 
 ### --------------- FP --------------------------
