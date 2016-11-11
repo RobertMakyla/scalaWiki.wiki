@@ -1,12 +1,8 @@
-### ------------ Scala Language , Revising -----------------
-
- - quick reviewing *Programming in Scala* (now: 24: red-black trees)
- - Revising *Scala for the impatient* + playground (0/25 chapters)  -  manifesty
-
 ### --------------- FP --------------------------
- - Promise vs Future, Await...onComplete (callback method)
 
  - *Functional Programming in Scala* + excercises (0/15 chapters)
+
+ - Promise vs Future, Await...onComplete (callback method)
 
  - *Scala Design Patterns* - from Safari
     + Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
@@ -18,7 +14,7 @@
 
 ### --------- frameworks ----------------------
 
- - *Akka Actors* start ( http://doc.akka.io/)
+ - *Akka Actors* ( http://doc.akka.io/)
  - *Akka Actors* Visualisation !
  - *Akka Actors* error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/
  - Akka Streams !!!
