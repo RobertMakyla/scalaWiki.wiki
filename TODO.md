@@ -4,12 +4,15 @@
 
  - Promise vs Future, Await...onComplete (callback method)
 
- - *Scala Design Patterns* - from Safari
+ - WIRING :
+    + PiotrTarsa way (http://forum.4programmers.net/Inzynieria_oprogramowania/276798-wstrzykiwanie_zaleznosci_a_testy_jednostkowe_-_zloty_srodek?p=1292297#id1292297)
+    + PiotrTarsa way (extended in testinator)
     + Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
     + Pattern: "Thin Cake" Pattern (DI by Warski)  http://www.warski.org/blog/2014/02/using-scala-traits-as-modules-or-the-thin-cake-pattern/
 
  - *ScalaZ* ( \/- http://eed3si9n.com/learning-scalaz/ ) 3 weeks
 
+ - *Scala Design Patterns* - from Safari
 
 ### --------- frameworks ----------------------
 
