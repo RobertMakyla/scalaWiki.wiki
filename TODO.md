@@ -7,7 +7,6 @@
  - *Scala Design Patterns* - from Safari
     + Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
     + Pattern: "Thin Cake" Pattern (DI by Warski)  http://www.warski.org/blog/2014/02/using-scala-traits-as-modules-or-the-thin-cake-pattern/
-    + scala design patterns (FlatSpec Fixture) !!! 
 
  - *ScalaZ* ( \/- http://eed3si9n.com/learning-scalaz/ ) 3 weeks
 
