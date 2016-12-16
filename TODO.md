@@ -2,9 +2,9 @@
 
  - *Functional Programming in Scala* exercises (**all before Ex3.1 / 15 done**)
 
- - Promise vs Future, Await...onComplete (callback method)
+ - Promise vs Future, Await.result/ready ... onComplete/recover (callback methods)
 
- - WIRING :
+ - WIRING (DI):
     + PiotrTarsa way (http://forum.4programmers.net/Inzynieria_oprogramowania/276798-wstrzykiwanie_zaleznosci_a_testy_jednostkowe_-_zloty_srodek?p=1292297#id1292297)
     + PiotrTarsa way (extended in testinator)
     + Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
@@ -16,7 +16,7 @@
 
 ### --------- frameworks ----------------------
 
- - *Akka Actors* ( http://doc.akka.io/)
+ - *Akka Actors* ( http://doc.akka.io/) - mailboxes / let it crash pattern
  - *Akka Actors* Visualisation !
  - *Akka Actors* error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/
  - Akka Streams !!!
