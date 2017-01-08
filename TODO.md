@@ -1,6 +1,6 @@
 ### --------------- FP --------------------------
 
- - *Functional Programming in Scala* exercises (**3 done, now chapter 4**)
+ - *Functional Programming in Scala* exercises (**now chapter 4.3.2**)
 
  - Promise vs Future, Await.result/ready ... onComplete/recover (callback methods)
 
