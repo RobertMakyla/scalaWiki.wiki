@@ -55,7 +55,7 @@
  - tcp/udp , protocols (sh/scp/ftp/telnet) MAC(WAN vs LAN), WIFI (crypting algorithms ,AES/Txxx, channels etc)
  - queues (dynamic queues, message brokers)
  - memory mgmt (-Xms and -Xmx, http://www.linuxatemyram.com/, Full GC: CPU consuming, heap/stack)
- - restful principles,  (best way of transfering)
+ - restful principles: https://en.wikipedia.org/wiki/Representational_state_transfer  (best way of transfering)
  - DevOps book (general healthy pipeline principles)
  - kolekcje w scali
  - algorytmy (np sortowania?)
