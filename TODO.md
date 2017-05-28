@@ -33,6 +33,11 @@
 - Slick - persistance for Scala
 - SBT  - some fast tutorial (http://www.scala-sbt.org/0.13/tutorial/index.html)
 
+- Tematy z ogłoszeń rekrutacyjnych (linkedin/gmail)  e.g. : The tech stack we are looking at is Scala, Akka (including persistence), Play, Kafka and Cassandra (Clustered), Postgres, DC/OS, Marathon, Docker, Gitlab. 
+
+lub
+
+Java 7/8, Scala, Spring Framework 4.x, Apache Tomcat, Hadoop 2.x, Apache Kafka, Apache ActiveMQ, Apache Camus, Apache Spark, Apache HBase, PostgreSQL 9.x, Apache Hive, Apache Oozie, HP Vertica, Apache Hawq, Tableau, AngularJS, Splunk, Hunk.
 
 ### ------- KATA ----------------------------
 
