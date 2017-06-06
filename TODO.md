@@ -60,6 +60,7 @@ e.g. : The tech stack we are looking at is Scala, **Akka** (including persistenc
 ### To Refresh
 
  - web sockets
+ - ssl / https / certs
  - web services
  - JVM / GC
  - tcp/udp , protocols (sh/scp/ftp/telnet) MAC(WAN vs LAN), WIFI (crypting algorithms ,AES/Txxx, channels etc)
