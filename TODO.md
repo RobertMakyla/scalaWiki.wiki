@@ -1,8 +1,6 @@
 ### --------------- FP --------------------------
 
- - *Functional Programming in Scala* exercises (**now chapter 6.1**)
-
- - Promise vs Future, Await.result/ready ... onComplete/recover (callback methods)
+ - *Functional Programming in Scala* exercises (**now chapter 8 **)
 
  - WIRING (DI):
     + PiotrTarsa way (http://forum.4programmers.net/Inzynieria_oprogramowania/276798-wstrzykiwanie_zaleznosci_a_testy_jednostkowe_-_zloty_srodek?p=1292297#id1292297)
