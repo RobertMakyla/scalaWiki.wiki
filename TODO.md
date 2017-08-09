@@ -1,7 +1,7 @@
 ### --------------- FP --------------------------
 
  - *Functional Programming in Scala* exercises (**now chapter 12.5**)
-
+ - semi groups (missing in red book)
  - WIRING (DI):
     + PiotrTarsa way (http://forum.4programmers.net/Inzynieria_oprogramowania/276798-wstrzykiwanie_zaleznosci_a_testy_jednostkowe_-_zloty_srodek?p=1292297#id1292297)
     + PiotrTarsa way (extended in testinator)
