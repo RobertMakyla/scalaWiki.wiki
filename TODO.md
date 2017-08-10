@@ -18,7 +18,8 @@
  - *Akka Actors* Visualisation !
  - *Akka Actors* error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/
  - Akka Streams !!!
- - AWS Amazon - cert web services - (RafG znalazl) https://aws.amazon.com/certification/certified-solutions-architect-associate/  (ksiazka: AWS Certified Solutions Architect Official Study Guide) 
+ - AWS Amazon - cert web services - (RafG znalazl) https://aws.amazon.com/certification/certified-solutions-architect-associate/  (ksiazka: AWS Certified Solutions Architect Official Study Guide) cloud, load balancing, distributed web services
+
  - Scala.JS ( Scala-to-js compilator, could cooperate with ReactJS lib like in fb, eg: on Akka HTTP + ActorSystem as server), ..., 
  - ReactJS -nie ma zarządzania stanem, tylko do renderowania widoku z danych (nie ma modelu ani controlera)
  - DIODE (https://github.com/ochrons/diode) unidirectional data flow in Frontend
