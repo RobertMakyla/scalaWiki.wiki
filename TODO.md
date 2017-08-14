@@ -1,7 +1,48 @@
 ### --------------- FP --------------------------
 
  - *Functional Programming in Scala* exercises (**now part 4**)
- - semi groups (missing in red book)
+ - semi groups endofunctors, (missing in red book)
+
+### ----------------- to commit in funProgInScala --- START
+Monoid
+	String, + , ""
+	Int   , * , 1
+	Int   , + , 0
+	X => Monad[X], flatMap(), unit()	
+
+Monad	
+	associativity:   m1 op ( m2 op m3)  == (m1 op m2 ) op m3 = 
+	
+					x => f0(x).flatMap( x => f1(x).flatMap(f2) ) == x => f0(x).flatMap(f1).flatMap(f2)
+	
+	
+	(f0.flatMap(f1)).flatMap(f2).flatMap(f3).flatMap( x => f4(x).flatMap(f5) )
+	
+	(0+1) + 2 + 3 + (4+5)
+	
+	Przez to że X => Monad[X], flatMap(), unit() jest monoidą, możemy skorzystać z associativity czyli możemy nestowac jak chcemy flatMapy w for -comprehension, dekomponując kod na osobne funkcje tóre zwracają monadę.. albo wszystko płasko m1.flatMap(f).flatMap(f).flatMap(f) ... jak chcemy
+	Bo to że samo składanie funcji można zrownoleglić teoretycznie na 2 wątki to nie ma dużego gaina (składanie funkcji jest trywialne - to komuptacje zajmują dużo czasu i chcemy je zparallelizować) 
+	
+a.flatMap { i =>
+  b(i).flatMap { j =>
+    c(i, j).map { k =>
+	  d(i, j, k)
+	}
+  }
+}
+
+for { 
+  n <- m
+  (i, j) <-
+    for {
+	  i <- a(n)
+	  j <- b(i)
+	} yield (i, j)
+  k <- c(i, j)
+} yield d(i, j, k)
+### ----------------- to commit in funProgInScala --- END
+
+
  - WIRING (DI):
     + PiotrTarsa way (http://forum.4programmers.net/Inzynieria_oprogramowania/276798-wstrzykiwanie_zaleznosci_a_testy_jednostkowe_-_zloty_srodek?p=1292297#id1292297)
     + PiotrTarsa way (extended in testinator)
