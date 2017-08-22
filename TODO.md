@@ -9,7 +9,7 @@
     + Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
     + Pattern: "Thin Cake" Pattern (DI by Warski)  http://www.warski.org/blog/2014/02/using-scala-traits-as-modules-or-the-thin-cake-pattern/
 
- - *ScalaZ* and *Cats* (http://eed3si9n.com/learning-scalaz/ ) 3 weeks
+ - *ScalaZ* and *Cats* (http://eed3si9n.com/learning-scalaz/ and/or https://virtuslab.com/blog/cats-library/ ) 3 weeks
 
  - *Scala Design Patterns* - from Safari
 
