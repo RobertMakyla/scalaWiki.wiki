@@ -19,7 +19,6 @@
  - *Akka Actors* Visualisation !
  - *Akka Actors* error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/
  - Akka Streams !!!
- - AWS Amazon - cert web services - (RafG znalazl) https://aws.amazon.com/certification/certified-solutions-architect-associate/  (ksiazka: AWS Certified Solutions Architect Official Study Guide) cloud, load balancing, distributed web services
 
  - Scala.JS ( Scala-to-js compilator, could cooperate with ReactJS lib like in fb, eg: on Akka HTTP + ActorSystem as server), ..., 
  - ReactJS -nie ma zarządzania stanem, tylko do renderowania widoku z danych (nie ma modelu ani controlera)
@@ -29,10 +28,13 @@
  - Play (whole server on netty)
  - Spark
  - KAFKA
+
+ - AWS Amazon - cert web services - (RafG znalazl) https://aws.amazon.com/certification/certified-solutions-architect-associate/  (ksiazka: AWS Certified Solutions Architect Official Study Guide) cloud, load balancing, distributed web services
  
 - Slick - persistance for Scala
 - SBT  - some fast tutorial (http://www.scala-sbt.org/0.13/tutorial/index.html)
 
+- Distruibuted systems: http://book.mixu.net/distsys/ebook.html
 
 - Tematy z ogłoszeń rekrutacyjnych (linkedin/gmail)  
 eg: (virtuslab): Great knowledge of Scala
@@ -45,26 +47,24 @@ e.g. : The tech stack we are looking at is Scala, **Akka** (including persistenc
 
 
 ### ------- KATA ----------------------------
-
+- Codility - used for recruitment processes
 - Kata: https://www.hackerrank.com
 - Kata: THE RED BOOK - exercises in playground
 - Kata: 99 scala problems !!! (21 done)
 
 
 ### ------------- in case of sleepless nights -------------
-
 - CleanCode (Best Practice for All Programmers)
-- CATS: https://www.scala-exercises.org/ 
 
 
 ### To Refresh
 
  - web sockets
- - ssl / https / certs
+ - ssl / https / certs / keytool / keystore
  - web services
  - JVM / GC
  - tcp/udp , protocols (sh/scp/ftp/telnet) MAC(WAN vs LAN), WIFI (crypting algorithms ,AES/Txxx, channels etc)
- - queues (dynamic queues, message brokers)
+ - queues (dynamic queues, message brokers, JMS ActiveMQ)
  - memory mgmt (-Xms and -Xmx, http://www.linuxatemyram.com/, Full GC: CPU consuming, heap/stack)
  - restful principles: https://en.wikipedia.org/wiki/Representational_state_transfer  (best way of transfering)
  - DevOps book (general healthy pipeline principles)
