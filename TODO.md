@@ -62,10 +62,12 @@ e.g. : The tech stack we are looking at is Scala, **Akka** (including persistenc
  - web sockets
  - ssl / https / certs / keytool / keystore
  - web services
- - JVM / GC
+ - JVM / GC (różne GC - GC1 ...)
  - tcp/udp , protocols (sh/scp/ftp/telnet) MAC(WAN vs LAN), WIFI (crypting algorithms ,AES/Txxx, channels etc)
  - queues (dynamic queues, message brokers, JMS ActiveMQ)
  - memory mgmt (-Xms and -Xmx, http://www.linuxatemyram.com/, Full GC: CPU consuming, heap/stack)
+ - -Xms3g -Xmx3g -Xss4m -XX:MaxPermSize=256m -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=/opt/OTC/JAWP/dump -verbose:gc -XX:+PrintGCTimeStamps -XX:+PrintGCDateStamps -XX:+PrintGCDetails -Xloggc:logs/jawp-gc-2017-08-23-21-11.log
+
  - restful principles: https://en.wikipedia.org/wiki/Representational_state_transfer  (best way of transfering)
  - DevOps book (general healthy pipeline principles)
  - kolekcje w scali
