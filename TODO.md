@@ -45,6 +45,7 @@ Experience with NoSQL
 
 e.g. : The tech stack we are looking at is Scala, **Akka** (including persistence), **Play**, **Kafka** and **Cassandra** (Clustered), Postgres, DC/OS, Marathon, **Docker**, Gitlab. Spring Framework 4.x, **Apache Tomcat**, Hadoop 2.x, Apache Kafka, Apache **ActiveMQ**, Apache **Camus**, Apache **Spark**, Apache HBase, PostgreSQL 9.x, Apache Hive, Apache Oozie, HP Vertica, Apache Hawq, Tableau, **AngularJS**, Splunk, Hunk, **ScalaJS**.
 
+- grafana / kibana
 
 ### ------- KATA ----------------------------
 - Codility - used for recruitment processes
