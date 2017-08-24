@@ -27,7 +27,7 @@
  - Json Web tokens - alternatywa dla Session/Cookies (po restarcie, user ciagle może działać bo ma tokeny w ktorych jest info do autentykacji)
  - *AngularJS jest mniej funkcyjny od ReackJS bo ma 2way data binding (duzo mutowalnego stanu)
  - Play (whole server on netty)
- - Spark, Hadoop
+ - Spark
  - KAFKA
  
 - Slick - persistance for Scala
