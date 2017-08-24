@@ -1,6 +1,6 @@
 ### --------------- FP --------------------------
 
- - *Functional Programming in Scala* exercises (**now chapter 14 **)
+ - *Functional Programming in Scala* exercises (**now chapter 15 **)
  - semi groups, endofunctors, (missing in red book)
 
  - WIRING (DI):
