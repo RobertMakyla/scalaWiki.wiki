@@ -62,7 +62,7 @@ e.g. : The tech stack we are looking at is Scala, **Akka** (including persistenc
  - web sockets
  - ssl / https / certs / keytool / keystore
  - web services
- - JVM / GC (różne GC - GC1 ...)
+ - JVM / GC (różne GC - GC1 ... https://www.optaplanner.org/blog/2015/07/31/WhatIsTheFastestGarbageCollectorInJava8.html )
  - tcp/udp , protocols (sh/scp/ftp/telnet) MAC(WAN vs LAN), WIFI (crypting algorithms ,AES/Txxx, channels etc)
  - queues (dynamic queues, message brokers, JMS ActiveMQ)
  - memory mgmt (-Xms and -Xmx, http://www.linuxatemyram.com/, Full GC: CPU consuming, heap/stack)
