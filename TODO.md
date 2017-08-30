@@ -14,12 +14,12 @@
 
 >  (In scalaz 8) There’s broad consensus on what’s in this tool bag, and it includes all of the following (both 
 >  definitions and implementations for standard types):
->     Data structures, like lists, optional data, and maps.
->     Algebraic structures, like rings and monoids.
->     CT structures, like monads and natural transformations.
->     Optics, like prisms and lenses.
->     Recursion schemes, like catamorphisms and anamorphisms.
->     A low-level effect system with concurrency primitives.
+> *    Data structures, like lists, optional data, and maps.
+> *    Algebraic structures, like rings and monoids.
+> *    CT structures, like monads and natural transformations.
+> *    Optics, like prisms and lenses.
+> *    Recursion schemes, like catamorphisms and anamorphisms.
+> *    A low-level effect system with concurrency primitives.
 
 
  - *Scala Design Patterns* - from Safari
