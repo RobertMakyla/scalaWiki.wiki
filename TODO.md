@@ -66,6 +66,7 @@ e.g. : The tech stack we are looking at is Scala, **Akka** (including persistenc
 
 
 ### ------------- in case of sleepless nights -------------
+- fajne artykuły (nawigacja w prawo i lewo) https://softwaremill.com/waste-no-time-in-queue/
 - CleanCode (Best Practice for All Programmers)
 
 
