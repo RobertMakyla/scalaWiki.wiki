@@ -80,11 +80,10 @@ e.g. : The tech stack we are looking at is Scala, **Akka** (including persistenc
  - DevOps book (general healthy pipeline principles)
  - kolekcje w scali
  - algorytmy (np sortowania?)
- - some GangOfFour patterns
-
-Iterator ( next():A , hasNext():Boolean - without exposing elements to outside world)
-Strategy (implementation chosen at runtime eg parse(fName:String) for *.txt use TextParser, for *.xml XmlParser )
-Observer (Observer.update() , notify() )
+ - some GangOfFour patterns :
++ Iterator ( next():A , hasNext():Boolean - without exposing elements to outside world)
++ Strategy (implementation chosen at runtime eg parse(fName:String) for *.txt use TextParser, for *.xml XmlParser )
++ Observer (Observer.update() , notify() )
 
 ### DONE
 
