@@ -1,10 +1,5 @@
 ### --------------- FP --------------------------
 
- - WIRING (DI):
-    + PiotrTarsa way (http://forum.4programmers.net/Inzynieria_oprogramowania/276798-wstrzykiwanie_zaleznosci_a_testy_jednostkowe_-_zloty_srodek?p=1292297#id1292297)
-    + Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
-    + Pattern: "Thin Cake" Pattern (DI by Warski)  http://www.warski.org/blog/2014/02/using-scala-traits-as-modules-or-the-thin-cake-pattern/
-
  - *Cats* (http://eed3si9n.com/learning-scalaz/ and/or https://virtuslab.com/blog/cats-library/ ) 3 weeks
  - *ScalaZ* http://degoes.net/articles/scalaz8-is-the-future
 
@@ -92,3 +87,8 @@ e.g. : The tech stack we are looking at is Scala, **Akka** (including persistenc
  - Scala for the Impatients
  - Programming in Scala (By Odersky)
  - Functional Programming in Scala 
+
+ - WIRING (DI):
+    + PiotrTarsa way (http://forum.4programmers.net/Inzynieria_oprogramowania/276798-wstrzykiwanie_zaleznosci_a_testy_jednostkowe_-_zloty_srodek?p=1292297#id1292297)
+    + Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
+    + Pattern: "Thin Cake" Pattern (DI by Warski)  http://www.warski.org/blog/2014/02/using-scala-traits-as-modules-or-the-thin-cake-pattern/
