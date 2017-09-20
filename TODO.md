@@ -17,7 +17,6 @@
 > *    Recursion schemes, like catamorphisms and anamorphisms.
 > *    A low-level effect system with concurrency primitives.
 
- -  as supplement of GangOfFour patterns (Iterator, Strategy, Observer) :
  -  *Scala-Specific Design Patterns* - chapter 10 and 11 from Safari http://techbus.safaribooksonline.com/book/programming/scala/9781785882500/design-pattern-categories/ch01lvl2sec12_html#X2ludGVybmFsX0h0bWxWaWV3P3htbGlkPTk3ODE3ODU4ODI1MDAlMkZjaDAxbHZsMnNlYzEzX2h0bWwmcXVlcnk9
 
 ### --------- frameworks ----------------------
@@ -81,6 +80,11 @@ e.g. : The tech stack we are looking at is Scala, **Akka** (including persistenc
  - DevOps book (general healthy pipeline principles)
  - kolekcje w scali
  - algorytmy (np sortowania?)
+ - some GangOfFour patterns
+
+Iterator ( next():A , hasNext():Boolean - without exposing elements to outside world)
+Strategy (implementation chosen at runtime eg parse(fName:String) for *.txt use TextParser, for *.xml XmlParser )
+Observer (Observer.update() , notify() )
 
 ### DONE
 
