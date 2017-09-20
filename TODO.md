@@ -17,8 +17,8 @@
 > *    Recursion schemes, like catamorphisms and anamorphisms.
 > *    A low-level effect system with concurrency primitives.
 
-
- - *Scala Design Patterns* - from Safari
+ - as supplement of GangOfFour patterns (Iterator, Strategy, Observer) :
+ *Scala-Specific Design Patterns* - from Safari (http://techbus.safaribooksonline.com/book/programming/scala/9781785882500/design-pattern-categories/ch01lvl2sec12_html#X2ludGVybmFsX0h0bWxWaWV3P3htbGlkPTk3ODE3ODU4ODI1MDAlMkZjaDAxbHZsMnNlYzEzX2h0bWwmcXVlcnk9)
 
 ### --------- frameworks ----------------------
 
