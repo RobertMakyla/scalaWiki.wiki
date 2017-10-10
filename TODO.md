@@ -1,7 +1,9 @@
 ### --------------- FP --------------------------
 
+ - *ScalaZ* (+ scalaZ 8 ) http://degoes.net/articles/scalaz8-is-the-future
+
+briefly just to compare with scalaZ :
  - *Cats* (http://eed3si9n.com/learning-scalaz/ and/or https://virtuslab.com/blog/cats-library/ ) 3 weeks
- - *ScalaZ* http://degoes.net/articles/scalaz8-is-the-future
 
 >  (In scalaz 8) There’s broad consensus on what’s in this tool bag, and it includes all of the following (both 
 >  definitions and implementations for standard types):
@@ -30,14 +32,12 @@
  - Spark
  - KAFKA
 
- - AWS Amazon - cert web services - (RafG znalazl) https://aws.amazon.com/certification/certified-solutions-architect-associate/  (ksiazka: AWS Certified Solutions Architect Official Study Guide) cloud, load balancing, distributed web services
- 
 - Slick - persistance for Scala
 - SBT  - some fast tutorial (http://www.scala-sbt.org/0.13/tutorial/index.html)
 
 - Distruibuted systems: http://book.mixu.net/distsys/ebook.html
 
-- Tematy z ogłoszeń rekrutacyjnych (linkedin/gmail)  
+- Tematy z ogłoszeń rekrutacyjnych (linkedin/gmail/ nofluffjobs-> scala krakow !!!! )  
 eg: (virtuslab): Great knowledge of Scala
 Good knowledge of Akka
 Good knowledge of asynchronous programming
