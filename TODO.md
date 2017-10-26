@@ -94,4 +94,5 @@ e.g. : The tech stack we are looking at is Scala, **Akka** (including persistenc
     + Pattern: "Thin Cake" Pattern (DI by Warski)  http://www.warski.org/blog/2014/02/using-scala-traits-as-modules-or-the-thin-cake-pattern/
 
 ------------------- notes-------------------------
+
 hm -500 (26.10.2017)
