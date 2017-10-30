@@ -1,18 +1,11 @@
 ### --------------- FP --------------------------
 
- - *ScalaZ* (+ scalaZ 8 ) http://degoes.net/articles/scalaz8-is-the-future
+ - *ScalaZ* http://degoes.net/articles/scalaz8-is-the-future
+
+ - what's new in scalaZ 8 ?
 
 briefly just to compare with scalaZ :
  - *Cats* (http://eed3si9n.com/learning-scalaz/ and/or https://virtuslab.com/blog/cats-library/ ) 3 weeks
-
->  (In scalaz 8) There’s broad consensus on what’s in this tool bag, and it includes all of the following (both 
->  definitions and implementations for standard types):
-> *    Data structures, like lists, optional data, and maps.
-> *    Algebraic structures, like rings and monoids.
-> *    CT structures, like monads and natural transformations.
-> *    Optics, like prisms and lenses.
-> *    Recursion schemes, like catamorphisms and anamorphisms.
-> *    A low-level effect system with concurrency primitives.
 
  -  *Scala-Specific Design Patterns* - chapter 10 and 11 from Safari http://techbus.safaribooksonline.com/book/programming/scala/9781785882500/design-pattern-categories/ch01lvl2sec12_html#X2ludGVybmFsX0h0bWxWaWV3P3htbGlkPTk3ODE3ODU4ODI1MDAlMkZjaDAxbHZsMnNlYzEzX2h0bWwmcXVlcnk9
 
@@ -32,7 +25,10 @@ briefly just to compare with scalaZ :
  - Spark
  - KAFKA
 
+ - Docker (DevOps)
+
 - Slick - persistance for Scala
+
 - SBT  - some fast tutorial (http://www.scala-sbt.org/0.13/tutorial/index.html)
 
 - Distruibuted systems: http://book.mixu.net/distsys/ebook.html
