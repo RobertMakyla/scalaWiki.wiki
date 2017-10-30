@@ -1,11 +1,13 @@
 ### --------------- FP --------------------------
 
- - *ScalaZ* http://degoes.net/articles/scalaz8-is-the-future
+ - *ScalaZ*
 
  - what's new in scalaZ 8 ?
 
 briefly just to compare with scalaZ :
  - *Cats* (http://eed3si9n.com/learning-scalaz/ and/or https://virtuslab.com/blog/cats-library/ ) 3 weeks
+
+ - shapeless
 
  -  *Scala-Specific Design Patterns* - chapter 10 and 11 from Safari http://techbus.safaribooksonline.com/book/programming/scala/9781785882500/design-pattern-categories/ch01lvl2sec12_html#X2ludGVybmFsX0h0bWxWaWV3P3htbGlkPTk3ODE3ODU4ODI1MDAlMkZjaDAxbHZsMnNlYzEzX2h0bWwmcXVlcnk9
 
