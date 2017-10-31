@@ -1,12 +1,13 @@
 ### ---------- Validation example ---------------
 
 ```scala
-	
+  val rawCfg = ConfigFactory.load(s"conf/${hostName.value}")
+
   private def optional(property: String): ValidationNel[String, Option[String]] =
-    (get(property): Option[String] ).success
+    (rawCfg.getString(property): Option[String] ).success
 
   private def required(property: String): ValidationNel[String, String] =
-    (get(property): Option[String]).toSuccess(s"$property not set").toValidationNel
+    (rawCfg.getString(property): Option[String]).toSuccess(s"$property not set").toValidationNel
 
 	
 	val appToSthQueue = required("some.property.string")
