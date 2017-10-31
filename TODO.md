@@ -17,10 +17,10 @@
        val jms: Validation[NonEmptyList[String], JMSConfig] = (
        appToSthQueue |@|
       (sthToAppQueue: ValidationNel[String, String]) |@|
-      (providerUrl: ValidationNel[String, String]) |@|
+      (providerUrl: ValidationNel[String, Option[String]]) |@|
        connectionString |@|
        sslPath |@|
-    )(JMSConfig.apply /* JMSConfig.apply takes Strings and returns Config file - or list of failures */ )
+    )(JMSConfig.apply /* JMSConfig.apply takes Strings (or Option[String]) and returns Config file - or list of failures */ )
 
     val app = (ldap |@| jms |@| db |@| others )(AppConfig.apply /* takes different configs and return App Config*/)
 ```
