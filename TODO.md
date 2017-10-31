@@ -1,3 +1,30 @@
+### ---------- Validation example ---------------
+
+```scala
+	
+  private def optional(property: String): ValidationNel[String, Option[String]] =
+    (get(property): Option[String] ).success
+
+  private def required(property: String): ValidationNel[String, String] =
+    (get(property): Option[String]).toSuccess(s"$property not set").toValidationNel
+
+	
+	val appToSthQueue = required("some.property.string")
+	
+	/************************************************************/
+	
+	
+       val jms: Validation[NonEmptyList[String], JMSConfig] = (
+       appToSthQueue |@|
+      (sthToAppQueue: ValidationNel[String, String]) |@|
+      (providerUrl: ValidationNel[String, String]) |@|
+       connectionString |@|
+       sslPath |@|
+    )(JMSConfig.apply /* JMSConfig.apply takes Strings and returns Config file - or list of failures */ )
+
+    val app = (ldap |@| jms |@| db |@| others )(AppConfig.apply /* takes different configs and return App Config*/)
+```
+
 ### --------------- FP --------------------------
 
  - *ScalaZ*
