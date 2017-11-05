@@ -1,6 +1,7 @@
 ### --------------- FP --------------------------
 
  - *ScalaZ*
+ - revise & clean scala's wiki: what's a type class ? implicit evidence making **phantom type class** : https://blog.codecentric.de/en/2016/02/phantom-types-scala/
 
  - what's new in scalaZ 8 ?
 
