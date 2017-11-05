@@ -25,12 +25,15 @@ briefly just to compare with scalaZ :
  - Json Web tokens - alternatywa dla Session/Cookies (po restarcie, user ciagle może działać bo ma tokeny w ktorych jest info do autentykacji)
  - *AngularJS jest mniej funkcyjny od ReackJS bo ma 2way data binding (duzo mutowalnego stanu)
  - Play (whole server on netty)
- - Spark
  - KAFKA
+ - Spark
 
  - Docker (DevOps)
 
 - Slick - persistance for Scala
+- fs2 (concurrency mgmt in scala), Monix (concurrency mgmt in scala), 
+
+- http4s, dobbie (from scalaIO conference)
 
 - SBT  - some fast tutorial (http://www.scala-sbt.org/0.13/tutorial/index.html)
 
