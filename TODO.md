@@ -26,12 +26,13 @@ briefly just to compare with scalaZ :
  - *AngularJS jest mniej funkcyjny od ReackJS bo ma 2way data binding (duzo mutowalnego stanu)
  - Play (whole server on netty)
  - KAFKA
+ - Cassandra ( NoSQL database; * clustered ); Mongo DB (NoSQL database)
  - Spark
 
  - Docker (DevOps)
 
 - Slick - persistance for Scala
-- fs2 (concurrency mgmt in scala), Monix (concurrency mgmt in scala), 
+- fs2 (concurrency mgmt in scala), Monix (concurrency mgmt in scala), fibers - concurrency for sclaa in scalaz 8
 
 - http4s, dobbie (from scalaIO conference)
 
