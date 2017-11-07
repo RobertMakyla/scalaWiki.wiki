@@ -6,7 +6,7 @@
  - what's new in scalaZ 8 ?
 
 briefly just to compare with scalaZ :
- - *Cats* (http://eed3si9n.com/learning-scalaz/ and/or https://virtuslab.com/blog/cats-library/ ) 3 weeks
+ - *Cats* (http://eed3si9n.com/learning-scalaz/ and/or https://virtuslab.com/blog/cats-library/ ) 3 weeks or  (https://www.scala-exercises.org/)
 
  - shapeless
 
@@ -34,7 +34,7 @@ briefly just to compare with scalaZ :
 - Slick - persistance for Scala
 - fs2 (concurrency mgmt in scala), Monix (concurrency mgmt in scala), fibers - concurrency for sclaa in scalaz 8
 
-- http4s, dobbie (from scalaIO conference)
+- http4s, dobbie (https://www.scala-exercises.org/)
 
 - SBT  - some fast tutorial (http://www.scala-sbt.org/0.13/tutorial/index.html)
 
