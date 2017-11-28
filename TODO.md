@@ -1,6 +1,9 @@
 ### --------------- FP --------------------------
 
  - *ScalaZ*
+
+https://underscore.io/books/scala-with-cats/ 
+
  - revise & clean scala's wiki: what's a type class (https://blog.scalac.io/2017/04/19/typeclasses-in-scala.html) ? implicit evidence making **phantom type class** : https://blog.codecentric.de/en/2016/02/phantom-types-scala/
 
  - what's new in scalaZ 8 ?
