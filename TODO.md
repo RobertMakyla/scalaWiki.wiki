@@ -99,7 +99,8 @@ e.g. : The tech stack we are looking at is Scala, **Akka** (including persistenc
     + Mc Wire (DI for scala, by Warski: http://di-in-scala.github.io/) - discusses other DI :-)
     + Pattern: "Thin Cake" Pattern (DI by Warski)  http://www.warski.org/blog/2014/02/using-scala-traits-as-modules-or-the-thin-cake-pattern/
 
-------------------- OTC Clearing ------------------
+### OTC Clearing
+
 Giełda - regulowana z każdej strony, zapewnia liquidity (zawsze będzie można kupić/sprzedać akcje), zabezpieczenie klientów przed niemożnością kupna / sprzedaży
 
 OTC - nie jest tak regulowana - nie ma takiego wspólnego miejsca jak giełda - trzeba się dogadywać osobno z CCP (over the counter) żeby zrobić swapa np CDS (creditd default swap) albo IRS (interest rate swap).. a Swap to jest zamiana/zabezpieczenie ryzykownej tranzakcji na inną - droższą ale basrdziej bezpieczną..
@@ -117,5 +118,5 @@ client______HsbcBroker_______LCH______dealer
 
 
 
-------------------- notes-------------------------
+# notes
 HM -700  2017-12-08
