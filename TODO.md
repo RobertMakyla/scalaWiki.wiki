@@ -109,11 +109,11 @@ client ________ Seller     (robią CDS, np client dał jakiś kredyt komuś i ch
 
 ale co jeśli Seller w razie potrzeby nie wypłaci clientowi tej rekompensary (tutaj kolejne ryzyko) - wiec trzeba sClearować tego swapa (przez LCH)
 
-client________LCH________ dealer
+client________(LCH)________ Seller     
 
 Clearing House bierze na siebie ryzyko swapów ale nie kazdy moze u niego clearowac- client musi to zrobic przez brokera
 
-client______HsbcBroker_______LCH______dealer
+client______HsbcBroker_______(LCH)______Seller
 
 
 
