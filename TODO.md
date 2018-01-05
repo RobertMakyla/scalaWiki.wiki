@@ -111,12 +111,15 @@ ale co jeśli Seller w razie potrzeby nie wypłaci clientowi tej rekompensary (t
 
 client________(LCH)________ Seller     
 
-Clearing House bierze na siebie ryzyko swapów ale nie kazdy moze u niego clearowac- client musi to zrobic przez brokera
+Clearing House bierze na siebie ryzyko swapów ale nie kazdy moze u niego clearowac- client musi to zrobic przez brokera (w jego warstwie jest JAWP)
 
-client______HsbcBroker_______(LCH)______Seller
+client______HsbcBroker(JAWP)_______(LCH)______Seller
 
+Każde clearowanie swapa w LCH kosztuje (swapom jest naliczany Initial Margin), wiec HSBCBoker musi wiedzieć ile może naliczyć IM swapowi żeby go automatycznie sclearować w LCH. Dlatego Hsbc Broker (JAWP) posiada portfel klienta: Limit, Utilisation i sposób kalkulacji IM dla Swapów. Jak wpływaja kolejne Swapy to HsbcBroker może zdecydować czy automatycznie puścić swapa do clearowania (gdy Utilisation + bierzący IM nie przekroczy Limitów)
 
+W kazdym Clearing House są inne software'y do liczenia IM (LCH - Smart, Eurex - Prisma) i robią to na podstawie danych/raportów.
 
+Każdy swap (produkt finansowy) jest traktowany inaczej. Dodatkowo są operacje nettingu (mergowanie swapów - usuwanie starych i wrzucanie efektu merga)..
 
 ### notes
 HM -700  2017-12-08
