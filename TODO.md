@@ -120,3 +120,4 @@ W kazdym Clearing House są inne software'y do liczenia IM (LCH - Smart, Eurex -
 Każdy swap (produkt finansowy) jest traktowany inaczej. Dodatkowo są operacje nettingu (mergowanie swapów - usuwanie starych i wrzucanie efektu merga)..
 
 ### notes
+HM -700 31.01.2018
