@@ -31,6 +31,7 @@ briefly just to compare with scalaZ :
  - Spark
 
  - Docker (DevOps)
+ - apache avro vs jackson (serializers)
 
 - Slick - persistance for Scala
 - fs2 (concurrency mgmt in scala), Monix (concurrency mgmt in scala), fibers - concurrency for sclaa in scalaz 8
@@ -122,3 +123,4 @@ Każdy swap (produkt finansowy) jest traktowany inaczej. Dodatkowo są operacje 
 ### notes
 HM -700  31.01.2018
 HM -1,5k 02.03.2018
+HM   0   18.03.2018
