@@ -124,3 +124,4 @@ Każdy swap (produkt finansowy) jest traktowany inaczej. Dodatkowo są operacje 
 HM -700  31.01.2018
 HM -1,5k 02.03.2018
 HM   0   18.03.2018
+HM -1,5k 07.05.2018
