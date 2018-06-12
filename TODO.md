@@ -24,6 +24,7 @@ briefly just to compare with scalaZ :
  - ReactJS -nie ma zarządzania stanem, tylko do renderowania widoku z danych (nie ma modelu ani controlera)
  - DIODE (https://github.com/ochrons/diode) unidirectional data flow in Frontend
  - Json Web tokens - alternatywa dla Session/Cookies (po restarcie, user ciagle może działać bo ma tokeny w ktorych jest info do autentykacji)
+ - oauth / jwc/jwt
  - *AngularJS jest mniej funkcyjny od ReackJS bo ma 2way data binding (duzo mutowalnego stanu)
  - Play (whole server on netty)
  - KAFKA
