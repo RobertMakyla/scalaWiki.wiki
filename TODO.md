@@ -25,6 +25,7 @@ briefly just to compare with scalaZ :
  - DIODE (https://github.com/ochrons/diode) unidirectional data flow in Frontend
  - Json Web tokens - alternatywa dla Session/Cookies (po restarcie, user ciagle może działać bo ma tokeny w ktorych jest info do autentykacji)
  - oauth / jwc/jwt
+ - JS vs. Typescript 
  - *AngularJS jest mniej funkcyjny od ReackJS bo ma 2way data binding (duzo mutowalnego stanu)
  - Play (whole server on netty)
  - KAFKA
