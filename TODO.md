@@ -31,7 +31,7 @@ briefly just to compare with scalaZ :
  - KAFKA
  - Cassandra ( NoSQL database; * clustered ); Mongo DB (NoSQL database)
  - Spark (big data - on coursera ?)
- - Data Science (machine learning  - spark ??? )
+ - Data Science (machine learning: https://www.infoworld.com/article/3031690/analytics/why-you-should-use-spark-for-machine-learning.html )
  - Docker (DevOps)
  - apache avro vs jackson (serializers)
 
