@@ -30,8 +30,8 @@ briefly just to compare with scalaZ :
  - Play (whole server on netty)
  - KAFKA
  - Cassandra ( NoSQL database; * clustered ); Mongo DB (NoSQL database)
- - Spark
-
+ - Spark (big data - on coursera ?)
+ - Data Science (machine learning  - spark ??? )
  - Docker (DevOps)
  - apache avro vs jackson (serializers)
 
@@ -41,6 +41,8 @@ briefly just to compare with scalaZ :
 - http4s, dobbie (https://www.scala-exercises.org/)
 
 - SBT  - some fast tutorial (http://www.scala-sbt.org/0.13/tutorial/index.html)
+
+- Google stack (Google Cloud Platform - GPC) vs Amazon stack (AWS - amazon web services ?)
 
 - Distruibuted systems: http://book.mixu.net/distsys/ebook.html
 
