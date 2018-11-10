@@ -1,26 +1,41 @@
 ### --------------- FP --------------------------
 
+ (1w until 18Nov18)
+ - revise & clean scala's wiki: 
+ - what's a type class (https://blog.scalac.io/2017/04/19/typeclasses-in-scala.html) ? implicit evidence making  
+ - phantom type class** : https://blog.codecentric.de/en/2016/02/phantom-types-scala/
+
+(1w until 25Nov18)
  - *ScalaZ*
+ - monad IO
 
 https://underscore.io/books/scala-with-cats/ 
 
- - revise & clean scala's wiki: what's a type class (https://blog.scalac.io/2017/04/19/typeclasses-in-scala.html) ? implicit evidence making **phantom type class** : https://blog.codecentric.de/en/2016/02/phantom-types-scala/
-
+(1w until 2Dec18)
  - what's new in scalaZ 8 ?
 
-briefly just to compare with scalaZ :
+ - briefly just to compare with scalaZ :
  - *Cats* (http://eed3si9n.com/learning-scalaz/ and/or https://virtuslab.com/blog/cats-library/ ) 3 weeks
 
+(1w until 9Dec18)
  -  *Scala-Specific Design Patterns* - chapter 10 and 11 from Safari http://techbus.safaribooksonline.com/book/programming/scala/9781785882500/design-pattern-categories/ch01lvl2sec12_html#X2ludGVybmFsX0h0bWxWaWV3P3htbGlkPTk3ODE3ODU4ODI1MDAlMkZjaDAxbHZsMnNlYzEzX2h0bWwmcXVlcnk9
 
 ### --------- frameworks ----------------------
 
+(2w until 23Dec18)
  - *Akka Actors* ( http://doc.akka.io/) - mailboxes / let it crash pattern
  - *Akka Actors* Visualisation !
  - *Akka Actors* error kernel pattern - in actors: https://petabridge.com/blog/how-actors-recover-from-failure-hierarchy-and-supervision/
+
+(1w until 30Dec18)
  - Akka Streams !!!
 
- - Scala.JS ( Scala-to-js compilator, could cooperate with ReactJS lib like in fb, eg: on Akka HTTP + ActorSystem as server), ..., 
+(1w until 6Jan19)
+ - ScalaJS ( Scala-to-js compilator, could cooperate with ReactJS lib like in fb, eg: on Akka HTTP + ActorSystem as server), ..., 
+
+(1w until 13Jan19)
+ - SBT  - some fast tutorial (http://www.scala-sbt.org/0.13/tutorial/index.html)
+
  - ReactJS -nie ma zarządzania stanem, tylko do renderowania widoku z danych (nie ma modelu ani controlera)
  - DIODE (https://github.com/ochrons/diode) unidirectional data flow in Frontend
  - Json Web tokens - alternatywa dla Session/Cookies (po restarcie, user ciagle może działać bo ma tokeny w ktorych jest info do autentykacji)
@@ -40,8 +55,6 @@ briefly just to compare with scalaZ :
 
 - http4s, dobbie (https://www.scala-exercises.org/)
 
-- SBT  - some fast tutorial (http://www.scala-sbt.org/0.13/tutorial/index.html)
-
 - Google stack (Google Cloud Platform - GPC) vs Amazon stack (AWS - amazon web services ?)
 
 - Distruibuted systems: http://book.mixu.net/distsys/ebook.html
@@ -55,7 +68,8 @@ Experience with NoSQL
 
 e.g. : The tech stack we are looking at is Scala, **Akka** (including persistence), **Play**, **Kafka** and **Cassandra** (Clustered), Postgres, DC/OS, Marathon, **Docker**, Gitlab. Spring Framework 4.x, **Apache Tomcat**, Hadoop 2.x, Apache Kafka, Apache **ActiveMQ**, Apache **Camus**, Apache **Spark**, Apache HBase, PostgreSQL 9.x, Apache Hive, Apache Oozie, HP Vertica, Apache Hawq, Tableau, **AngularJS**, Splunk, Hunk, **ScalaJS**.
 
-- grafana / kibana
+
+- monitoring: grafana (+influx DB) / kibana (online logging)
 
 ### ------- KATA ----------------------------
 - Codility - used for recruitment processes
@@ -66,11 +80,11 @@ e.g. : The tech stack we are looking at is Scala, **Akka** (including persistenc
 
 ### ------------- in case of sleepless nights -------------
 - fajne artykuły (nawigacja w prawo i lewo) https://softwaremill.com/waste-no-time-in-queue/
-- CleanCode (Best Practice for All Programmers)
+- CleanCode / Clean Coder (Best Practice for All Programmers)
 
 
 ### To Refresh
- - java 8 / 9
+ - java 8 / 9 / ... ?
  - web sockets
  - ssl / https / certs / keytool / keystore
  - web services
@@ -106,11 +120,11 @@ e.g. : The tech stack we are looking at is Scala, **Akka** (including persistenc
 
 Giełda - regulowana z każdej strony, zapewnia liquidity (zawsze będzie można kupić/sprzedać akcje), zabezpieczenie klientów przed niemożnością kupna / sprzedaży
 
-OTC - nie jest tak regulowana - nie ma takiego wspólnego miejsca jak giełda - trzeba się dogadywać osobno z CCP (over the counter) żeby zrobić swapa np CDS (creditd default swap) albo IRS (interest rate swap).. a Swap to jest zamiana/zabezpieczenie ryzykownej tranzakcji na inną - droższą ale basrdziej bezpieczną..
+OTC (over the counter) - nie jest tak regulowana - nie ma takiego wspólnego miejsca jak giełda - trzeba się dogadywać osobno z CCP  żeby zrobić swapa np CDS (creditd default swap) albo IRS (interest rate swap).. a Swap to jest zamiana/zabezpieczenie ryzykownej tranzakcji na inną - droższą ale bardziej bezpieczną..
 
 client ________ Seller     (robią CDS, np client dał jakiś kredyt komuś i chce się zabezpieczyc ze jak nie dostanie jakiejś raty od spłacającego to Seller mu odpali jakas rekompensate.. .za takie zabezpieczenie client bedzie płacił Sellerowi co miesiąc jakąś składkę - to jest CDS)
 
-ale co jeśli Seller w razie potrzeby nie wypłaci clientowi tej rekompensary (tutaj kolejne ryzyko) - wiec trzeba sClearować tego swapa (przez LCH)
+ale co jeśli Seller w razie potrzeby nie wypłaci clientowi tej rekompensary (tutaj kolejne ryzyko) - wiec trzeba zClearować tego swapa (przez LCH - London Clearing house)
 
 client________(LCH)________ Seller     
 
